@@ -1,0 +1,6 @@
+{
+  "Name": "APImigration",
+  "ProjectType": "Tests",
+  "Description": "Migrating Test Cases, Test Sets, Requirements/Work Items from TestRail, ADO to Test Manager",
+  "MainFile": "Main.xaml"
+}
